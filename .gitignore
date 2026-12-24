@@ -1,0 +1,11 @@
+target/
+out/
+node_modules/
+dist/
+*.log
+*.dmp
+.env
+.env.*
+.vs/
+.vscode/
+Thumbs.db
