@@ -1,0 +1,2 @@
+cargo:rustc-link-search=native=C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\target\release\build\webview2-com-sys-9bdf8af6535bf9e0\out\x64
+cargo:rustc-link-lib=advapi32

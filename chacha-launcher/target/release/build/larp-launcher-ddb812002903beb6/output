@@ -1,0 +1,37 @@
+cargo:rerun-if-changed=icons/icon.ico
+cargo:rerun-if-changed=icons/icon.png
+cargo:rerun-if-env-changed=VODKA_BUILD_ID
+cargo:rustc-env=VODKA_BUILD_ID=dev
+cargo:rerun-if-env-changed=VODKA_SOURCE_COMMIT
+cargo:rustc-env=VODKA_SOURCE_COMMIT=dev
+cargo:rerun-if-changed=../../crates/larp-gpu/src/retired_shaders.rs
+cargo:rerun-if-changed=C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\src-tauri\../../shaders/replace
+cargo:rustc-link-arg-bin=larp-launcher=/DEPENDENTLOADFLAG:0x800
+cargo:rerun-if-env-changed=TAURI_CONFIG
+cargo:rustc-check-cfg=cfg(desktop)
+cargo:rustc-cfg=desktop
+cargo:rustc-check-cfg=cfg(mobile)
+cargo:rerun-if-changed=C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\src-tauri\tauri.conf.json
+cargo:rustc-env=TAURI_ANDROID_PACKAGE_NAME_APP_NAME=chacha
+cargo:rustc-env=TAURI_ANDROID_PACKAGE_NAME_PREFIX=app_mimi
+cargo:rustc-check-cfg=cfg(dev)
+cargo:PERMISSION_FILES_PATH=C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\target\release\build\larp-launcher-ddb812002903beb6\out\app-manifest\__app__-permission-files
+cargo:rerun-if-changed=C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\src-tauri\capabilities
+cargo:rerun-if-env-changed=REMOVE_UNUSED_COMMANDS
+cargo:rustc-env=TAURI_ENV_TARGET_TRIPLE=x86_64-pc-windows-msvc
+package.metadata does not exist
+Microsoft (R) Windows (R) Resource Compiler Version 10.0.10011.16384
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+cargo:rustc-link-arg=C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\target\release\build\larp-launcher-ddb812002903beb6\out\resource.lib
+cargo:rustc-link-arg=/NODEFAULTLIB:libvcruntimed.lib
+cargo:rustc-link-arg=/NODEFAULTLIB:vcruntime.lib
+cargo:rustc-link-arg=/NODEFAULTLIB:vcruntimed.lib
+cargo:rustc-link-arg=/NODEFAULTLIB:libcmtd.lib
+cargo:rustc-link-arg=/NODEFAULTLIB:msvcrt.lib
+cargo:rustc-link-arg=/NODEFAULTLIB:msvcrtd.lib
+cargo:rustc-link-arg=/NODEFAULTLIB:libucrt.lib
+cargo:rustc-link-arg=/NODEFAULTLIB:libucrtd.lib
+cargo:rustc-link-arg=/DEFAULTLIB:libcmt.lib
+cargo:rustc-link-arg=/DEFAULTLIB:libvcruntime.lib
+cargo:rustc-link-arg=/DEFAULTLIB:ucrt.lib

@@ -1,0 +1,14 @@
+C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\target\release\deps\serde-e2386761a5cebb37.d: C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\target\release\build\serde-1eff860db378f3b0\out/private.rs
+
+C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\target\release\deps\libserde-e2386761a5cebb37.rlib: C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\target\release\build\serde-1eff860db378f3b0\out/private.rs
+
+C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\target\release\deps\libserde-e2386761a5cebb37.rmeta: C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\target\release\build\serde-1eff860db378f3b0\out/private.rs
+
+C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs:
+C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs:
+C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs:
+C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs:
+C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs:
+C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\target\release\build\serde-1eff860db378f3b0\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\gegas\\Desktop\\CHACHA-0.9.3\\chacha-launcher\\target\\release\\build\\serde-1eff860db378f3b0\\out

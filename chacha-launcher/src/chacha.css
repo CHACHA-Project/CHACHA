@@ -1,0 +1,30 @@
+/* CHACHA / Mimi Labs. All surfaces follow the user's palette. */
+:root{--sk:0deg;--r:9px}
+.app-frame{--sk:0deg;--r:9px;background:var(--bg)}
+.app-frame .titlebar{background:transparent}
+.app-frame .top{background:linear-gradient(112deg,color-mix(in srgb,var(--accent) 9%,var(--bg)) 0%,var(--bg) 42%,var(--bg-elevated));border-bottom:1px solid var(--border)}
+.top .brand{gap:7px;margin-inline-end:18px}
+.top .brand .brand-mark{color:var(--accent);height:34px;width:34px;filter:drop-shadow(0 0 12px color-mix(in srgb,var(--accent) 24%,transparent))}
+.top .brand b{font:900 21px/1 Archivo,system-ui;letter-spacing:.045em}
+.top .nav .nv{font:650 15px/1 Archivo,system-ui;letter-spacing:.01em;text-transform:none;padding-inline:14px;gap:7px}
+.ch-nav-icon,.ch-tool{display:inline-flex;align-items:center;justify-content:center}
+.ch-nav-icon svg,.ch-tool svg{width:17px;height:17px}
+.top .nav .slab{background:color-mix(in srgb,var(--accent) 13%,var(--bg));border:1px solid color-mix(in srgb,var(--accent) 32%,var(--bg));border-radius:10px}
+.top .nav .nv[aria-selected=true]{color:var(--accent)}
+.top .ch-tools{gap:6px}
+.top .ch-tool{border:1px solid var(--border);width:34px;height:34px;border-radius:10px;background:var(--surface);color:var(--fg-muted);cursor:pointer}
+.ch-tool:hover,.ch-tool[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
+.tabs,.app-frame .actionbar{background:var(--bg-elevated)}
+.app-frame .actionbar{border-top:1px solid var(--border)}
+.app-frame .canvas{background:radial-gradient(ellipse at 85% 0%,color-mix(in srgb,var(--accent) 5%,transparent),transparent 52%),var(--bg)}
+.app-frame .setting-row:hover{background:color-mix(in srgb,var(--surface) 70%,transparent)}
+.app-frame :is(.picker,.choice,.input,.btn,.side-card,.look,.card){border-radius:9px}
+.app-frame .card-head .card-title,.app-frame .page-head h1{font-style:normal;letter-spacing:-.02em}
+.app-frame .actionbar .launch-group{border-radius:12px;box-shadow:0 6px 22px color-mix(in srgb,var(--accent) 10%,transparent)}
+.app-frame #topbar-launch{font-style:normal;letter-spacing:.04em}
+.actionbar .rail-update-ver,.ch-about strong{color:var(--accent)}
+.ch-about{padding:16px;min-width:235px;line-height:1.55}
+.ch-about p{color:var(--fg-muted);margin:5px 0}
+.top.compact-links .ch-nav-icon,.top.icon-links .ch-nav-icon{display:none}
+@media(max-width:940px){.top .ch-nav-icon{display:none}.top .nav .nv{padding-inline:10px}.top .brand{margin-inline-end:3px}}
+@media(max-width:840px){.top .brand b{display:none}}

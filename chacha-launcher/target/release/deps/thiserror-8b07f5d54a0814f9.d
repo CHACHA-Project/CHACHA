@@ -1,0 +1,14 @@
+C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\target\release\deps\thiserror-8b07f5d54a0814f9.d: C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\target\release\build\thiserror-2f84cde129e127b2\out/private.rs
+
+C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\target\release\deps\libthiserror-8b07f5d54a0814f9.rlib: C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\target\release\build\thiserror-2f84cde129e127b2\out/private.rs
+
+C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\target\release\deps\libthiserror-8b07f5d54a0814f9.rmeta: C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\target\release\build\thiserror-2f84cde129e127b2\out/private.rs
+
+C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs:
+C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs:
+C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs:
+C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs:
+C:\Users\gegas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs:
+C:\Users\gegas\Desktop\CHACHA-0.9.3\chacha-launcher\target\release\build\thiserror-2f84cde129e127b2\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\gegas\\Desktop\\CHACHA-0.9.3\\chacha-launcher\\target\\release\\build\\thiserror-2f84cde129e127b2\\out
