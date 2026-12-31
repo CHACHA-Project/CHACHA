@@ -63,6 +63,11 @@ pub(crate) fn open(target: &OsStr) -> Result<()> {
     Ok(())
 }
 
+/// Only Windows keeps a readable command for each link scheme.
+pub(crate) fn link_command(_: &str) -> Option<String> {
+    None
+}
+
 pub(crate) fn startup_error(app: &tauri::AppHandle, message: String) {
     use tauri_plugin_dialog::{DialogExt, MessageDialogKind};
     let handle = app.clone();

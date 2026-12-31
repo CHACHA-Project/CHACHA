@@ -7,6 +7,7 @@ Project highlights
 - Performance overlay (F9) and in-game settings (F10).
 - Inherited support for DLSS, FSR, XeSS, frame generation, HDR and ultrawide displays.
 - Shader preparation, runtime management, diagnostics and mod profiles.
+- A Servers page with the public servers of AmericasM, a separate multiplayer program that you install yourself.
 Downloads and support
 Use the Releases and Issues tabs of this repository for CHACHA downloads and bug reports. Verify release checksums when provided. Do not use legacy upstream download or update endpoints for CHACHA.
 
