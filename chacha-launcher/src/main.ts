@@ -29,6 +29,7 @@ import {
   updateShaderDrawer,
 } from './pages/play'
 import { refreshPlaytime, refreshSaveSources } from './pages/saves'
+import { checkAmericasM, searchServers } from './pages/servers'
 import {
   selectSettingsSection,
   drawSettingsTabContent,
@@ -339,6 +340,8 @@ function wireEvents(): void {
     } else if (target.id === 'setting-search') {
       state.search = target.value
       redrawFilteredSettings()
+    } else if (target.id === 'server-search') {
+      searchServers(target.value)
     } else if (target.dataset.slider) {
       const key = target.dataset.slider
       const idx = Number.parseInt(target.value, 10)
@@ -517,6 +520,7 @@ function wireEvents(): void {
 
   window.addEventListener('focus', () => {
     if (state.tab === 'Mods') void refreshMods()
+    if (state.tab === 'Servers') void checkAmericasM()
     void refreshSettings()
     void refreshDisplays()
   })

@@ -13,6 +13,31 @@ pub(crate) fn open(target: &OsStr) -> Result<()> {
     Ok(())
 }
 
+/// The command Windows runs for links of this scheme, if a program registered one.
+pub(crate) fn link_command(scheme: &str) -> Option<String> {
+    use windows::Win32::System::Registry::{HKEY_CLASSES_ROOT, RRF_RT_REG_SZ, RegGetValueW};
+    use windows::core::{HSTRING, PCWSTR};
+
+    let key = HSTRING::from(format!("{scheme}\\shell\\open\\command"));
+    let mut data = [0u16; 2048];
+    let mut size = size_of_val(&data) as u32;
+    // SAFETY: the key is NUL-terminated and size is the writable byte capacity of the buffer.
+    let status = unsafe {
+        RegGetValueW(
+            HKEY_CLASSES_ROOT,
+            &key,
+            PCWSTR::null(),
+            RRF_RT_REG_SZ,
+            None,
+            Some(data.as_mut_ptr().cast()),
+            Some(&mut size),
+        )
+    };
+    status.ok().ok()?;
+    let text = String::from_utf16(&data[..size as usize / 2]).ok()?;
+    Some(text.trim_end_matches('\0').to_owned())
+}
+
 fn window_error_message(error: &str, runtime_available: bool) -> String {
     let mut message = format!("VODKA could not open the launcher window.\n\n{error}");
     if !runtime_available {

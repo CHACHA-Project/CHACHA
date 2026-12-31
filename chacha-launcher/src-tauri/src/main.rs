@@ -20,6 +20,7 @@ mod profiles;
 mod quick_play;
 mod runtimes;
 mod save_import;
+mod servers;
 mod settings;
 mod shortcut;
 mod updater;
@@ -769,6 +770,7 @@ const COMMUNITY_LINKS: &[(&str, &str)] = &[
     ("larpcity-releases", "https://github.com/larpcity/larp/releases"),
     ("nvidia-driver", "https://www.nvidia.com/en-us/geforce/drivers/"),
     ("virage", "https://github.com/VIrage-bench/VIrage"),
+    ("americasm", "https://americasm.tech/"),
 ];
 
 /// The folder `vodka.exe` runs from (its runtimes, the MFG ini), or the
@@ -1123,6 +1125,9 @@ fn main() {
             mods::updates::link_mod,
             mods::updates::check_mod_update,
             open_link,
+            servers::list_servers,
+            servers::americasm_installed,
+            servers::join_server,
             pc_checks,
             pc_fix,
             pc_setup_preview,

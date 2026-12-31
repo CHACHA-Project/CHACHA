@@ -19,6 +19,7 @@ import { benchmarkPage } from './pages/benchmark'
 import { modsPage, refreshMods, runModAction } from './pages/mods'
 import { gameFileWarning, launchNotices, playHeading, playPage, updateFactsBar, updateQuickGraphics, updateShaderDrawer } from './pages/play'
 import { refreshSaveSources, runSaveAction, savesPage } from './pages/saves'
+import { refreshServers, runServerAction, serversPage } from './pages/servers'
 import {
   drawSettingsTabContent,
   flushPendingWrites,
@@ -78,6 +79,7 @@ const pages: Record<Tab, { label: string; icon: string; page: Page }> = {
   Benchmark: { label: 'Benchmark', icon: icons.benchmark, page: benchmarkPage },
   Saves: { label: 'Saves', icon: icons.folder, page: savesPage },
   Mods: { label: 'Mods', icon: icons.mods, page: modsPage },
+  Servers: { label: 'Servers', icon: icons.servers, page: serversPage },
   System: { label: 'System', icon: icons.setup, page: systemPage },
   Logs: { label: 'Logs', icon: icons.console, page: logsPage },
 }
@@ -157,6 +159,8 @@ function getTopbarSubtitle(): string {
         ? t('For troubleshooting and testing. The defaults are best for most players.') : ''
     case 'Mods':
       return t('Changes apply the next time you play.')
+    case 'Servers':
+      return ''
     case 'Benchmark':
       return t('Measure frame rates with VIrage and compare runs.')
     case 'Saves':
@@ -412,7 +416,7 @@ function applyTokenColorChange(tokenKey: string, hexValue: string, fromCoreAccen
   scheduleColorSave()
 }
 
-const primary: Tab[] = ['Settings', 'Saves', 'Mods', 'System']
+const primary: Tab[] = ['Settings', 'Saves', 'Mods', 'System', 'Servers']
 const subTabs: Partial<Record<Tab, string[]>> = {
   get System() {
     return state.boot?.platform.actions.includes('benchmark')
@@ -495,7 +499,7 @@ function updateHints(): void {
 
 export function navigate(event: KeyboardEvent): boolean {
   if (event.isComposing || event.altKey || state.editingProfile) return false
-  if (event.ctrlKey && /^[1-4]$/.test(event.key)) {
+  if (event.ctrlKey && /^[1-5]$/.test(event.key)) {
     selectTab(primary[Number(event.key) - 1], true)
   } else if (!event.ctrlKey && !event.metaKey && !event.shiftKey && /^[qe]$/i.test(event.key) &&
       !(event.target as Element).closest('input:not([type=range],[type=checkbox]), textarea, select, :is([contenteditable], :popover-open)')) {
@@ -626,6 +630,7 @@ function normalizeTab(value: string): Tab {
     case 'Settings':
     case 'Saves':
     case 'Mods':
+    case 'Servers':
     case 'System':
     case 'Logs': return value
     default: return 'Settings'
@@ -654,6 +659,7 @@ function selectTab(destination: string, focus = false): void {
     }
     if (state.tab === 'Saves') void refreshSaveSources()
     if (state.tab === 'Mods') void refreshMods()
+    if (state.tab === 'Servers') void refreshServers()
   }
   if (focus) el('tab-' + primaryTab())?.focus()
   if (destination === 'Runtimes' && focus) el('runtime-section')?.scrollIntoView({ block: 'start' })
@@ -742,6 +748,11 @@ async function runAction(name: string, triggerBtn?: HTMLButtonElement): Promise<
     case 'mods-delete':
     case 'mods-restore':
       await runModAction(name, triggerBtn)
+      break
+    case 'servers-refresh':
+    case 'servers-site':
+    case 'servers-join':
+      await runServerAction(name, triggerBtn)
       break
     case 'dismiss-shader-result':
       state.shaderResult = undefined
